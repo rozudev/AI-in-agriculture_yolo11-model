@@ -1,8 +1,3 @@
-# PROJECT: EFSB Detection Research Prototype (1st version)
-# DEVELOPED BY: Fatima Rose P. Torres
-# DESCRIPTION:
-# This system utilizes a custom-trained YOLO11 Nano model to detect Fruit and Shoot Borer in eggplant farms.
-
 import cv2 as cv
 from ultralytics import YOLO
 
@@ -18,7 +13,7 @@ def rescaleFrame(frame, scale=0.75):
     return cv.resize(frame, dimensions, interpolation=cv.INTER_AREA)
 
 #read video
-capture = cv.VideoCapture('eggplant farm video/eggplant1.mp4')
+capture = cv.VideoCapture('eggplant demo-video/eggplant1.mp4')
 
 while True:
     isTrue, frame = capture.read()
