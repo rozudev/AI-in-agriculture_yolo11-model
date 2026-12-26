@@ -5,6 +5,8 @@ An AI-powered agricultural computer vision research project focused on detecting
 
 This repository documents the development and experimentation of the computer vision models, beginning with the first prototype, progressing through comparative model experiments, and culminating in the final YOLO11n model intended for edge-AI deployment.
 
+![image alt](https://github.com/rozudev/AI-in-agriculture_yolo11-model/blob/main/model%20results/final%20system%20model/val_batch0_labels.jpg?raw=true)
+
 ---
 
 ## Project Overview
