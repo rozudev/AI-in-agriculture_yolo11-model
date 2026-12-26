@@ -552,26 +552,26 @@ The project involved multiple stages of dataset collection, annotation, preparat
 
 The following Roboflow projects document the datasets used during model development:
 
-1. Prototype 1 Dataset: [INSERT ROBOFLOW LINK]
-2. Prototype 2 Dataset: [INSERT ROBOFLOW LINK]
-3. Final Model Dataset: [INSERT ROBOFLOW LINK]
+1. Prototype 1 Dataset: [https://app.roboflow.com/rozudev-lab/1st-prototype-efsb-eggplant-detection/browse?queryText=&pageSize=100&startingIndex=0&browseQuery=true]
+2. Prototype 2 Dataset: [https://app.roboflow.com/rozudev-lab/2nd-prototype-efsb-eggplant-detection/browse?queryText=&pageSize=100&startingIndex=0&browseQuery=true]
+3. Final Model Dataset: [https://app.roboflow.com/rozudev-lab/efsb-infestation-detection-using-yolo11-final-stage-research/browse?queryText=&pageSize=100&startingIndex=0&browseQuery=true]
 
 ### Kaggle Training Notebooks
 
 The following Kaggle notebooks contain the model training and experimentation workflows:
 
-1. Prototype 1 Training: [INSERT KAGGLE LINK]
-2. Prototype 2.1 Training (YOLO11s): [INSERT KAGGLE LINK]
-3. Prototype 2.2 Training (YOLO11n): [INSERT KAGGLE LINK]
-4. Final Model Training: [INSERT KAGGLE LINK]
+1. Prototype 1 Training: [https://www.kaggle.com/code/fatimaroseptorres/1st-prototype-efsb-eggplant-detection-yolo11n]
+2. Prototype 2.1 Training (YOLO11s): [https://www.kaggle.com/code/fatimaroseptorres/2nd-prototype-efsb-detection-yolo11s]
+3. Prototype 2.2 Training (YOLO11n): [https://www.kaggle.com/code/fatimaroseptorres/2nd-prototype-efsb-detection-yolo11n]
+4. Final Model Training: [https://www.kaggle.com/code/fatimaroseptorres/final-system-efsb-detection-eggplant]
 
 ### YouTube Demonstrations
 
 Video demonstrations showing the detection process and project outputs:
 
-1. Prototype Demonstration: [INSERT YOUTUBE LINK]
-2. Model Detection Demonstration: [INSERT YOUTUBE LINK]
-3. Final System Demonstration: [INSERT YOUTUBE LINK]
+1. 1st Prototype Demonstration: [https://www.youtube.com/shorts/5SLFLQ5rwqI]
+2. 2nd Prototype Demonstration: [https://www.youtube.com/shorts/l79TnnDsFk0]
+3. Final System Demonstration: [https://www.youtube.com/shorts/RgWvafJLTpA]
 
 ---
 
@@ -581,12 +581,13 @@ This project was conducted as an eight-member school research group.
 
 Although all members contributed to the overall research project through shared expenses, documentation, research worksheets, and other group responsibilities, the technical development of the computer vision system was primarily handled by one member.
 
-### Technical Leader, Primary AI Developer, and Lead Researcher
+### My Role: Technical Leader, Primary AI Developer, and Lead Researcher
 
-**Primary responsibilities:**
+**My Primary responsibilities and Contributions:**
 
 - Led the development of the computer vision component.
 - Designed and developed the YOLO11 object detection models independently.
+- Designed the system architecture of the project.
 - Managed the model development process using Roboflow and Kaggle.
 - Personally collected the eggplant images used during Prototype 1 and Prototype 2.
 - Participated in the final farm data collection alongside three other group members, contributing to the collection of more than 2,000 original images.
