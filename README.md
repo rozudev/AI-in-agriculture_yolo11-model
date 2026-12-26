@@ -23,6 +23,16 @@ Three major development stages were conducted:
 
 The repository also contains functional software prototypes that allow users to test the trained models using video input and observe their detection outputs.
 
+## Related Repository
+
+This repository focuses on the development, training, evaluation, and comparison of the YOLO11 eggplant crop-damage detection models, from the initial prototype to the final trained model.
+
+For the Raspberry Pi 5 deployment, real-time detection implementation, and complete system setup, visit the companion repository:
+
+**[Crop Damage Detection – Raspberry Pi](https://github.com/rozudev/crop-damage-detection_raspberry-pi)**
+
+This companion repository documents how the final YOLO11 model is integrated with Raspberry Pi 5 and OpenCV to create a functional crop-damage detection system.
+
 ## Project Goals
 
 The primary goals of this project are:
