@@ -660,7 +660,7 @@ The repository is intended for educational, research, and development purposes.
 
 This project was developed as part of a collaborative agricultural research initiative involving eight student researchers.
 
-Special recognition is given to the technical lead and primary AI developer for independently handling the computer vision model development pipeline, including initial dataset collection, annotation, model training, comparative experimentation, software prototyping, and Raspberry Pi 5 integration.
+Special recognition is given to me as the technical lead and primary AI developer of the research group for independently handling the computer vision model development pipeline, including initial dataset collection, annotation, model training, comparative experimentation, software prototyping, and Raspberry Pi 5 integration.
 
 The contributions of all group members through research collaboration, financial support, documentation, and field data collection are also acknowledged.
 
