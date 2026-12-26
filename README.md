@@ -677,5 +677,3 @@ Third-party datasets, external resources, and dependencies may have separate lic
 **Developed as part of an AI in Agriculture research project.**
 
 **Technologies:** Python · YOLO11 · OpenCV · Roboflow · Kaggle · Raspberry Pi 5 · Edge AI
-
-**Repository:** `AI-in-agriculture_yolo11-model`
