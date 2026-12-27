@@ -627,7 +627,6 @@ Although the final model represents the most developed version of the project, s
 - Background false detections and classification errors require continued evaluation.
 - Detection performance may vary depending on lighting, camera angle, image quality, and environmental conditions.
 - The model requires additional testing under different real-world agricultural conditions.
-- Reported evaluation metrics do not independently establish real-world field reliability.
 
 ### Future Improvements
 
