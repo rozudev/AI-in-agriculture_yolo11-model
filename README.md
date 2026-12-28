@@ -76,8 +76,7 @@ The repository is organized into the following files and directories:
 - Python 3.11
 - OpenCV
 - Ultralytics YOLO
-- NumPy
-- A Python IDE or code editor (Visual Studio Code, PyCharm, Vim, or another compatible IDE)
+- An IDE or code editor (Visual Studio Code, PyCharm, Vim, or another compatible IDE)
 - Git (optional, for cloning the repository)
 
 ### Development Tools
@@ -91,7 +90,7 @@ The repository is organized into the following files and directories:
 | Roboflow | Dataset management, annotation, and augmentation |
 | Kaggle | Model training and experimentation |
 | Raspberry Pi 5 | Edge-AI deployment platform |
-| Vim | Development environment used during implementation |
+| IDE | Development environment used during implementation |
 
 ### Hardware
 
